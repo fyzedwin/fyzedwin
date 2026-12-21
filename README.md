@@ -1,4 +1,4 @@
-![A Star Ferry on Victoria Harbour meets two enormous ducks. A UFO steals a taxi outside my Hong Kong apartment.](harbour.gif)
+![Live Hong Kong clock above Victoria Harbour. A Star Ferry meets two giant ducks and a UFO lifts a taxi outside my room.](https://fyzedwin-harbour-clock.vercel.app/harbour.svg)
 
 # Edwin Fang
 
